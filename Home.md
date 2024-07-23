@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-1. [Introduction](#introduction)
+1. [Introduction](https://github.com/djchateau/ISKTER/wiki#introduction)
 2. [Contributing](#contributing)
    1. [How to Contribute](#how-to-contribute)
    2. [Formatting Guidelines](#format-guidelines)
