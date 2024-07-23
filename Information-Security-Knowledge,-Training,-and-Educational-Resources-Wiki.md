@@ -1,12 +1,3 @@
-# Information Security Knowledge, Training, and Educational Resources Wiki
-
-## Table of Contents
-
-1. [Introduction](https://github.com/djchateau/ISKTER/wiki#introduction)
-2. [Contributing](https://github.com/djchateau/ISKTER/wiki#contributing)
-   1. [How to Contribute](https://github.com/djchateau/ISKTER/wiki#how-to-contribute)
-   2. [Formatting Guidelines](https://github.com/djchateau/ISKTER/wiki#formatting-guidelines)
-
 ## Introduction
 
 Welcome to the ISKTER Wiki! This will contain any relevant information to help document any useful information related to this project.
