@@ -1,0 +1,1 @@
+Follow me online: [Twitter](https://x.com/djchateau) | [Mastadon](https://infosec.exchange/@djchateau) | [LinkedIn](https://www.linkedin.com/feed/) | [BlueSky](https://bsky.app/profile/djchateau.bsky.social) | [Twitch](https://www.twitch.tv/dj_chateau)
