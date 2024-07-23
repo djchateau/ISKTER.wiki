@@ -1,10 +1,10 @@
-## Introduction
+# Introduction
 
 Welcome to the ISKTER Wiki! This will contain any relevant information to help document any useful information related to this project.
 
-## Contributing
+# Contributing
 
-### How to Contribute
+## How to Contribute
 
 If you'd like to add a resource to this growing list, please do the following:
 
@@ -69,7 +69,7 @@ If you'd like to add a resource to this growing list, please do the following:
 
 12. Once I receive the request, I will review it as soon as I am able to. If you have any questions, feel free to reached out to me on my various social media accounts so I can help clarify anything I left ambiguous or you feel like you didn't understand.
 
-### Formatting Guidelines
+## Formatting Guidelines
 
 Please follow these guidelines when formatting the resource being linked.
 
