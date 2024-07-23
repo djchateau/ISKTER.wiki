@@ -7,7 +7,7 @@
    1. [How to Contribute](https://github.com/djchateau/ISKTER/wiki#how-to-contribute)
    2. [Formatting Guidelines](https://github.com/djchateau/ISKTER/wiki#formatting-guidelines)
 
-# Introduction
+## Introduction
 
 Welcome to the ISKTER Wiki! This will contain any relevant information to help document any useful information related to this project.
 
