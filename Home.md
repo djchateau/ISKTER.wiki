@@ -5,7 +5,7 @@
 1. [Introduction](https://github.com/djchateau/ISKTER/wiki#introduction)
 2. [Contributing](https://github.com/djchateau/ISKTER/wiki#contributing)
    1. [How to Contribute](https://github.com/djchateau/ISKTER/wiki#how-to-contribute)
-   2. [Formatting Guidelines](#format-guidelines)
+   2. [Formatting Guidelines](https://github.com/djchateau/ISKTER/wiki#formatting-guidelines)
 
 # Introduction
 
@@ -76,7 +76,7 @@ If you'd like to add a resource to this growing list, please do the following:
 
    ![image](https://github.com/user-attachments/assets/bc7331da-9f05-4bb9-bdb0-5bdb56b05f59)
 
-12. I
+12. Once I receive the request, I will review it as soon as I am able to. If you have any questions, feel free to reached out to me on my various social media accounts so I can help clarify anything I left ambiguous or you feel like you didn't understand.
 
 ### Formatting Guidelines
 
